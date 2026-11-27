@@ -1,0 +1,30 @@
+# This repository is the handoff book only.
+# Nothing here is product source, and nothing here may be published
+# that the product tree deliberately keeps out of git.
+
+# Product material that must never appear in this repo, even by accident.
+resources/
+.venv/
+data/
+out/
+
+# Databases. The product tree keeps them out of git; so does this one.
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3.bak
+
+# Tooling scratch
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.log
+.DS_Store
+Thumbs.db
